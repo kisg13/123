@@ -28,7 +28,7 @@ jobs:
       - name: Extract app
         run: |
           mkdir site
-         unzip ShiftMoney-site-3.zip -d site
+          unzip ShiftMoney-site-3.zip -d site
           test -f site/index.html
 
       - name: Configure Pages
